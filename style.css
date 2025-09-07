@@ -1,0 +1,53 @@
+body, html{
+  background-color: white;
+  color: rgb(4, 11, 70);
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 40px;
+  transition: background 0.5s,color 0.5s ;
+  
+  
+  
+
+}
+html.dark, html.dark body {
+  background-color: rgb(13, 13, 13);
+  color: rgb(217, 192, 162);
+}
+button.Toggle{
+  background: #ccc8c8;
+  border: 3px solid rgb(19, 32, 99);
+  padding: 10px 15px;
+  font-size: 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.5s;
+
+}
+html.dark button.Toggle{
+  background: #04162b;
+  color: blanchedalmond;
+  border: 3px solid blanchedalmond;
+  
+}
+html.light button.Toggle{
+  background: #ffffff;
+  color: rgb(4, 6, 52);
+  border: 3px solid rgb(9, 5, 41);
+}
+
+
+
+button.Toggle span{
+  display: none;
+}
+html.dark button.Toggle span:first-child{
+  
+  display: inline;
+   
+}
+html.light button.Toggle span:last-child{
+  display: inline;
+   
+}
+
